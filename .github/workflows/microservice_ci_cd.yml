@@ -57,7 +57,7 @@ jobs:
                 java-version: '25'
 
             - name: Build JAR For Docker
-              working-directory: ${{ matrix.servic.path }}
+              working-directory: ${{ matrix.service.path }}
               run: mvn -B clean verify -DskipTests
 
             - name: Login To DockerHub
