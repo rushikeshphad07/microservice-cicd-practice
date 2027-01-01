@@ -79,7 +79,7 @@ jobs:
                 aws-region: ap-south-1
 
             - name: Update kubeconfig For EKS
-              run: aws eks update-kubeconfig --name tanjiro-cluster --region ap-south-1
+              run: aws eks update-kubeconfig --name new-cluster --region ap-south-1
 
             - name: Verify Connection
               run: kubectl get po
